@@ -36,9 +36,12 @@ body #content{margin:0;padding:0}
 .mast .tools button:hover,.mast .tools #theme-toggle:hover{color:var(--amber);background:none}
 .mast .tools svg{color:var(--amber)}
 .navbar{min-height:90px;justify-content:space-between;border-bottom:1px solid var(--rule-strong);gap:32px}
-.mast .mark{flex:none;display:block;color:var(--accent)}
-.mast .mark:hover{text-decoration:none}
-.mark pre{margin:0;font:5.4px/.98 Consolas,"IBM Plex Mono",monospace;white-space:pre;padding:0}
+.mast .mark{
+  flex:none;display:inline-flex;align-items:center;min-height:44px;white-space:nowrap;
+  color:var(--amber);font:400 39px/1.1 "Ma Shan Zheng","Kaiti TC","STKaiti","KaiTi","DFKai-SB","Noto Serif TC",serif;
+  letter-spacing:.09em;
+}
+.mast .mark:hover{color:var(--fg);text-decoration:none}
 .mast .navbar ul.main-menu{display:flex;align-items:center;gap:clamp(20px,2.4vw,40px);background:none;padding:0;margin:0;border:none;list-style:none}
 .mast .main-menu li{display:block;padding:0;margin:0;border:none}
 .mast .main-menu li::before,.mast ul.main-menu li a::before,.mast ul.main-menu li a::after,.mast ul.main-menu .nav-cursor{display:none}
@@ -53,7 +56,6 @@ body #content{margin:0;padding:0}
 .fieldline,.byline{color:var(--amber);font:500 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.1em;display:flex;gap:13px;align-items:center}
 .fieldline:before,.byline:before{content:"";width:28px;height:1px;background:var(--accent)}
 #home #profile-name,.research-heading h1{color:var(--fg);font:500 clamp(56px,5.5vw,79px)/1.1 var(--serif);letter-spacing:-.05em;text-transform:none;margin:11px 0 6px}
-#profile-name span{display:inline-block;font:400 .37em/1.4 "KaiTi","STKaiti","Microsoft JhengHei",serif;letter-spacing:.09em;margin-left:.3em;color:var(--amber);vertical-align:.21em;white-space:nowrap}
 #home .home-bio .position{font-weight:500;font-size:19px;color:var(--fg);margin-bottom:20px}
 #home .position span{margin:0 .22em;color:var(--accent)}
 #home .position a{color:inherit}
@@ -173,7 +175,7 @@ html:not([data-theme=light]) .paper-thumb img{filter:invert(.89) hue-rotate(180d
 @media (max-width:850px){
   .mast .navbar ul.main-menu{gap:15px}
   .navbar{min-height:78px;gap:12px}
-  .mark pre{font-size:4.4px}
+  .mast .mark{font-size:32px}
   .mast ul.main-menu li a,.mast ul.main-menu li a.active{font-size:11.5px}
   #home .introduction{padding:36px 0;grid-template-columns:1.35fr 1fr}
   .actions{gap:12px}
@@ -194,7 +196,6 @@ html:not([data-theme=light]) .paper-thumb img{filter:invert(.89) hue-rotate(180d
   .mast .topstrip .wrap,.mast .tools button,.mast .tools #theme-toggle{font-size:10px;letter-spacing:.02em;min-width:auto}
   .mast .tools button,.mast .tools button span{gap:4px}
   .mast .navbar{padding:16px 0 10px;display:block}
-  .mast .mark{width:max-content;margin-bottom:12px}
   .mast .navbar ul.main-menu{display:flex;flex-wrap:wrap;gap:2px 17px;justify-content:flex-start;line-height:1.3}
   .mast ul.main-menu li a,.mast ul.main-menu li a.active{line-height:1.4;font-size:12px;padding:6px 0}
   #home .introduction{display:flex;flex-direction:column;padding:30px 0 32px}
@@ -241,7 +242,6 @@ html:not([data-theme=light]) .paper-thumb img{filter:invert(.89) hue-rotate(180d
 @media(max-width:380px){
   :root{--gap:16px}
   .mast .console-switch span{display:none}
-  #profile-name span{font-size:.34em}
   #home .home-bio .fieldline{font-size:9.5px}
   #home .actions{gap:12px}
   #home .actions a{font-size:11.5px}
@@ -260,7 +260,7 @@ html:not([data-theme=light]) .paper-thumb img{filter:invert(.89) hue-rotate(180d
 #mini-term .term-line a{color:var(--amber)}
 @media(max-width:740px){
   .mast .navbar{display:flex;flex-wrap:wrap;gap:0 22px;padding:13px 0}
-  .mast .mark{margin:0 auto 0 0}
+  .mast .mark{margin:0 auto 0 0;font-size:30px}
   .mast .mobile-menu,.mast .quick-research{display:inline-flex;align-items:center;color:var(--fg);font:500 12px/1.2 var(--mono);height:37px}
   .mast .mobile-menu{width:36px;justify-content:center;margin-right:-7px}
   [data-page=research] .mast .quick-research{color:var(--amber)}
