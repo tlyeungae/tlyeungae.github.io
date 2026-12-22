@@ -1,13 +1,13 @@
 {
   "name": "TLY-001 — Tai Lo Yeung",
   "short_name": "TLY-001",
-  "description": "Personal academic website of Tai Lo Yeung, PhD candidate in Economics at USI Lugano.",
+  "description": "Personal academic website of Tai Lo Yeung, financial economist at USI Lugano.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "theme_color": "#0a0a0a",
-  "background_color": "#0a0a0a",
+  "theme_color": "#171817",
+  "background_color": "#171817",
   "categories": ["education", "productivity"],
   "lang": "en",
   "icons": [

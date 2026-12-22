@@ -3,8 +3,8 @@
   <head>
     <!-- Page setup -->
     <meta charset="utf-8">
-    <title>Tai Lo Yeung &middot; PhD Candidate in Economics, USI</title>
-    <meta name="description" content="Tai Lo Yeung — financial economist and PhD candidate at USI. Research in household finance on experience, memory, and current decisions, alongside work on China’s financial development and policy.">
+    <title>Tai Lo Yeung &middot; Financial Economist, USI Lugano</title>
+    <meta name="description" content="Tai Lo Yeung — financial economist and Scientific Collaborator at USI Lugano. Research in household finance on experience, memory, and current decisions, alongside work on China’s financial development and policy.">
     <meta name="author" content="Tai Lo Yeung">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
     <link rel="icon" type="image/png" href="logo.png">
@@ -13,7 +13,7 @@
     <!-- Share previews — Slack, Twitter/X, LinkedIn, iMessage -->
     <meta property="og:type" content="profile">
     <meta property="og:site_name" content="Tai Lo Yeung">
-    <meta property="og:title" content="Tai Lo Yeung · PhD Candidate in Economics, USI">
+    <meta property="og:title" content="Tai Lo Yeung · Financial Economist, USI Lugano">
     <meta property="og:description" content="Research in household finance on experience, memory, and current decisions, alongside work on China’s financial development and policy.">
     <meta property="og:url" content="https://tlyeungae.github.io/">
     <meta property="og:image" content="https://tlyeungae.github.io/folio.jpeg">
@@ -21,14 +21,14 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@tlyeungae">
     <meta name="twitter:creator" content="@tlyeungae">
-    <meta name="twitter:title" content="Tai Lo Yeung · PhD Candidate in Economics, USI">
+    <meta name="twitter:title" content="Tai Lo Yeung · Financial Economist, USI Lugano">
     <meta name="twitter:description" content="Research in household finance on experience, memory, and current decisions, alongside work on China’s financial development and policy.">
     <meta name="twitter:image" content="https://tlyeungae.github.io/folio.jpeg">
 
     <!-- PWA — installable as a home-screen app -->
     <link rel="manifest" href="manifest.webmanifest">
-    <meta name="theme-color" content="#f7f4ec">
-    <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#fbfaf6">
+    <meta name="theme-color" content="#171817" media="(prefers-color-scheme: dark)">
 
     <!-- Theme resolution — runs before first paint so the page never flashes.
          Light is the default for every visitor; dark applies only when the
@@ -53,75 +53,50 @@
     <link rel="apple-touch-icon" sizes="120x120" href="logo.png">
 
     <link rel="stylesheet" href="/css/social-circles.min.css">
-  
+
     <!-- Stylesheets -->
     <!-- Reset default styles and add support for google fonts -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet" type="text/css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" type="text/css" />
-   
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap" rel="stylesheet" type="text/css" />
+
     <!-- Custom styles -->
     <link href="style.css?v=20261117c" rel="stylesheet" type="text/css" />
 
+    <link rel="stylesheet" href="editorial.css?v=20261221a">
+
     <!-- jQuery -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>    
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
 
     <!-- Want to add Bootstrap? -->
     <!-- Visit: https://getbootstrap.com/docs/4.3/getting-started/introduction/ -->
-    
+
     <!-- Google meta -->
     <meta name="google-site-verification" content="GPSGgEQCAy0OaCHyajsP-g9pIZv1J0d01IknlBS6duc" />
   </head>
-  
+
   <body>
 
-    <div class="status-bar" aria-label="Academic status and research updates">
-      <span class="status-market"><span aria-hidden="true">●</span> Job market 2026&ndash;27</span>
-      <!-- Update this date when research content or a paper download changes, not for design-only releases. -->
-      <a class="status-research" href="#research">Research updated <time datetime="2026-11-12">12 Nov 2026</time></a>
-      <span class="right" id="status-clock" title="Local time in Lugano, Europe/Zurich">Lugano &middot; Switzerland</span>
-    </div>
-
-    <header id="header">
-      <button id="theme-toggle" type="button" aria-label="Toggle dark/light mode"></button>
-
-      <div class="compact-profile">
-        <div class="compact-identity">
-          <a class="compact-name" href="#home">Tai Lo Yeung <span lang="zh-Hant">楊大魯</span></a>
-          <p>PhD Candidate in Economics <span aria-hidden="true">/</span> USI Lugano</p>
-        </div>
-        <div class="compact-links">
-          <a href="CV.pdf?v=20261221">CV</a>
-          <a href="mailto:tai.lo.yeung@usi.ch">Email</a>
-        </div>
+    <header class="mast">
+    <div class="topstrip"><div class="wrap">
+      <span class="local"><i></i><span id="status-clock" title="Local time in Lugano, Switzerland">Lugano · Switzerland</span></span>
+      <a href="#research" class="last-change">Research updated <time datetime="2026-11-12">12 Nov 2026</time></a>
+      <div class="tools">
+        <button type="button" class="console-switch" title="Open terminal (backtick)" aria-label="Open terminal" aria-controls="mini-term" aria-expanded="false"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5l7 7-7 7m9-1h7"/></svg><span>Terminal</span></button>
+        <button id="theme-toggle" type="button" aria-label="Switch color theme"><span class="at-day"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg> Night</span><span class="at-night"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5M17 12a5 5 0 1 0-10 0 5 5 0 0 0 10 0"/></svg> Day</span></button>
       </div>
-
-      <pre class="ascii-logo">
- ██╗   ██╗███████╗██╗   ██╗███╗   ██╗ ██████╗
+    </div></div>
+    <div class="wrap navbar">
+      <a href="#home" class="mark" aria-label="Tai Lo Yeung, home"><pre aria-hidden="true"> ██╗   ██╗███████╗██╗   ██╗███╗   ██╗ ██████╗
  ╚██╗ ██╔╝██╔════╝██║   ██║████╗  ██║██╔════╝
   ╚████╔╝ █████╗  ██║   ██║██╔██╗ ██║██║  ███╗
    ╚██╔╝  ██╔══╝  ██║   ██║██║╚██╗██║██║   ██║
     ██║   ███████╗╚██████╔╝██║ ╚████║╚██████╔╝
-    ╚═╝   ╚══════╝ ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝   <span class="ver">v.2026.3</span>
-      </pre>
-
-      <div class="profile-box">
-        <div class="profile-row"><div class="k">name</div>        <div class="v">Tai Lo Yeung <span class="cn">楊&nbsp;大魯</span></div></div>
-        <div class="profile-row"><div class="k">role</div>        <div class="v">PhD Candidate &middot; Economics</div></div>
-        <div class="profile-row"><div class="k">institution</div> <div class="v">Universit&agrave; della Svizzera italiana (USI)</div></div>
-        <div class="profile-row"><div class="k">committee</div>   <div class="v">Lorenz Kueng &middot; Jessica Wachter &middot; Alberto Plazzi</div></div>
-        <div class="profile-row"><div class="k">visiting</div>    <div class="v">Wharton School (UPenn) &middot; 2025.01&ndash;2025.06</div></div>
-        <div class="profile-row"><div class="k">status</div>      <div class="v"><span class="ok">● ON THE JOB MARKET 2026&ndash;2027</span></div></div>
-        <div class="profile-row"><div class="k">contact</div>     <div class="v"><a href="mailto:tai.lo.yeung@usi.ch">tai.lo.yeung@usi.ch</a></div></div>
-        <div class="image-content profile-portrait">
-          <img src="folio.jpeg" alt="Tai Lo Yeung" class="hero-photo hero-light" width="3600" height="1800">
-          <img src="folio_dark.JPG" alt="Tai Lo Yeung" class="hero-photo hero-dark" width="5124" height="3416">
-        </div>
-      </div>
-
-      <nav class="main-nav">
-        <ul class="main-menu">
+    ╚═╝   ╚══════╝ ╚═════╝ ╚═╝  ╚═══╝ ╚═════╝</pre></a>
+      <a class="quick-research" href="#research">Research</a>
+      <button type="button" class="mobile-menu" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <nav aria-label="Main" id="menu"><ul class="main-menu">
           <li><a href="#home">Home</a></li>
           <li><a href="#research">Research</a></li>
           <li><a href="#discussion">Discussion</a></li>
@@ -131,58 +106,66 @@
           <li><a href="#photo">Photo</a></li>
         </ul>
       </nav>
-    </header>
-   
-    <div id="container">
+    </div>
+  </header>
+
+  <div id="container">
       <div class="inner">
-        <div id="content"> 
-          
+        <div id="content">
+
           <div id="home" class="content-region hide">
             <div class="content-wrapper">
 
-              <div class="image-content">
-                <img src="folio.jpeg"      alt="Tai Lo Yeung" class="hero-photo hero-light">
-                <img src="folio_dark.JPG" alt="Tai Lo Yeung" class="hero-photo hero-dark">
-              </div>
-
               <div class="text-content">
+      <section class="introduction" aria-labelledby="profile-name">
+        <div class="home-bio">
+          <div class="fieldline">Household &amp; behavioral finance</div>
+          <h1 id="profile-name">Tai Lo Yeung <span lang="zh-Hant">楊大魯</span></h1>
+          <p class="position">Scientific Collaborator <span>·</span> <a href="https://search.usi.ch/people/5c9c4e02c848b2b62af9223052fdbd00/yeung-tai-lo">USI Lugano</a></p>
+          <p class="intro-copy">I’m a financial economist studying how households save and invest. I focus on how earnings risk, memories of gains and losses, and public policy shape those decisions.</p>
+          <p class="next-role">In July 2027, I’ll join <strong>Imperial Business School</strong> at Imperial College London as a postdoctoral researcher.</p>
+          <div class="actions">
+            <a class="cv-action" href="CV.pdf?v=20261221" title="PDF · Updated December 2026">Curriculum vitae <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"/></svg></a>
+            <a class="contact" href="mailto:tai.lo.yeung@usi.ch"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg> tai.lo.yeung@usi.ch</a>
+          </div>
+        </div>
+        <div class="photo-frame">
+          <img src="folio.jpeg" class="at-day" width="3600" height="1800" alt="Tai Lo Yeung standing on a desert road">
+          <img src="folio_dark.JPG" class="at-night" width="5124" height="3416" alt="Tai Lo Yeung">
+        </div>
+        <details class="education">
+          <summary>Background &amp; education</summary>
+          <div class="education-body">
+            <p><a href="CV.pdf?v=20261221">Curriculum vitae</a> <small>[updated December 2026]</small></p>
+            <p>I earned my PhD in Economics at Università della Svizzera italiana (USI) in 2026. My doctoral committee consisted of Lorenz Kueng, Jessica Wachter, and Alberto Plazzi.</p>
+            <p>I received my bachelor’s degree in financial engineering from <a href="https://ems.whu.edu.cn/English.htm">武漢大學 (WHU)</a> in 2014 and a research master’s in finance from <a href="https://www.cass.cn/">中國社會科學院研究生院 (GSCASS)</a> in 2019, where I studied at the Institute of Finance and Banking. That training sparked my lasting interest in China’s financial development and economic policy. I then earned a master’s degree in economics from <a href="https://mscecon.hkust.edu.hk/">香港科大商學院 (HKUST Business School)</a> in 2020 and another master’s degree in economics and finance from <a href="https://bse.eu/study/masters-programs/financial-economics">Barcelona School of Economics (UPF)</a> in 2021 with a full tuition waiver. </p><p>I was a visiting scholar in the Finance Department at the <a href="https://fnce.wharton.upenn.edu/">Wharton School (UPenn)</a>, from January to June 2025, hosted by Prof. <a href="https://sylvaincatherine.net">Sylvain Catherine</a>.</p>
+          </div>
+        </details>
+      </section>
+      <section class="home-section" id="three-questions">
+                  <div class="section-heading"><h2>Research</h2><a href="#research">View all papers <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
 
-                <div class="home-bio">
-                  <p class="lede">
-                    <span class="dropcap">I</span><span class="lede-opener">am a PhD candidate</span> in the Department of Economics at <a href="https://search.usi.ch/people/5c9c4e02c848b2b62af9223052fdbd00/yeung-tai-lo">USI</a>. I received my bachelor&rsquo;s degree in financial engineering from <a href="https://ems.whu.edu.cn/English.htm">武漢大學 (WHU)</a> in 2014 and a research master&rsquo;s in finance from <a href="https://www.cass.cn/">中國社會科學院研究生院 (GSCASS)</a> in 2019, where I studied at the Institute of Finance and Banking. That training sparked my lasting interest in China&rsquo;s financial development and economic policy. I then earned a master&rsquo;s degree in economics from <a href="https://mscecon.hkust.edu.hk/">香港科大商學院 (HKUST Business School)</a> in 2020 and another master&rsquo;s degree in economics and finance from <a href="https://bse.eu/study/masters-programs/financial-economics">Barcelona School of Economics (UPF)</a> in 2021 with a full tuition waiver. I was a visiting scholar in the Finance Department at the <a href="https://fnce.wharton.upenn.edu/">Wharton School (UPenn)</a>, from January to June 2025, hosted by Prof. <a href="https://sylvaincatherine.net">Sylvain Catherine</a>.
-                  </p>
-                  <p class="research-thesis">
-                    I am a financial economist working in household finance. I study how households become investors and build wealth, with a focus on earnings opportunities, experience and memory, and the institutions governing saving and housing.
-                  </p>
-                  <p class="cv-line">
-                    <a href="CV.pdf?v=20261221" class="cv-link">Curriculum Vit&aelig;</a> <span class="cv-meta">[updated December 2026]</span>
-                  </p>
-                </div>
-
-                <section class="paper-section" id="three-questions">
-                  <h2 class="section-rubric">Research</h2>
-
-                  <div class="rq-cards">
-                    <article class="rq-card">
-                      <h3 class="rq-card-title">Earnings risk and household wealth</h3>
-                      <p class="rq-card-q">How do households turn uncertain earnings into lasting wealth? I study how opportunities and setbacks over a working life shape when people invest, how much they save, and what they can draw on when income falls.</p>
+                  <div class="strands">
+                    <article>
+                      <h3>Earnings risk and household wealth</h3>
+                      <p>How do households turn uncertain earnings into lasting wealth? I study how opportunities and setbacks over a working life shape when people invest, how much they save, and what they can draw on when income falls.</p>
                     </article>
-                    <article class="rq-card">
-                      <h3 class="rq-card-title">Experience, memory, and financial choice</h3>
-                      <p class="rq-card-q">How does financial experience shape the next decision? I study which gains and losses people remember, how they interpret outcomes they feel responsible for, and how those experiences influence the risks they take.</p>
+                    <article>
+                      <h3>Experience, memory, and financial choice</h3>
+                      <p>How does financial experience shape the next decision? I study which gains and losses people remember, how they interpret outcomes they feel responsible for, and how those experiences influence the risks they take.</p>
                     </article>
-                    <article class="rq-card">
-                      <h3 class="rq-card-title">Markets, policy, and household adjustment</h3>
-                      <p class="rq-card-q">What gives households the flexibility to change how they work or where they live? I study how market frictions and public policy shape those choices, with a particular interest in housing and economic development in China.</p>
+                    <article>
+                      <h3>Markets, policy, and household adjustment</h3>
+                      <p>What gives households the flexibility to change how they work or where they live? I study how market frictions and public policy shape those choices, with a particular interest in housing and economic development in China.</p>
                     </article>
                   </div>
 
-                  <a class="rq-papers" href="#research">View research papers <span aria-hidden="true">&rarr;</span></a>
+
                 </section>
 
-                <section class="paper-section" id="references-block">
-                  <h2 class="section-rubric">References</h2>
-                  <ol class="reference-list">
+                <section class="home-section" id="references-block">
+                  <div class="section-heading"><h2>References</h2></div>
+                  <ol class="refs">
                     <li>
                       <span class="ref-name">Lorenz Kueng</span>
                       <span class="ref-affil">Institute of Economics (IdEP), USI &middot; Swiss Finance Institute</span>
@@ -201,8 +184,8 @@
                   </ol>
                 </section>
 
-                <section class="paper-section" id="news">
-                  <h2 class="section-rubric">News &amp; Forthcoming</h2>
+                <section class="home-section" id="news">
+                  <div class="section-heading"><h2>News &amp; forthcoming</h2></div>
                   <ul class="news-list">
                     <li><span class="news-tminus" aria-label="To be announced">TBA</span></li>
                   </ul>
@@ -219,72 +202,46 @@
               </div>
             </div>
           </div>
-          
+
 <div id="research" class="content-region">
 
-  <header class="research-hero">
-    <p class="research-kicker">Household finance &middot; experience &middot; memory &middot; Chinese economy</p>
-    <h2 class="research-page-title">Research</h2>
-  </header>
-
-  <div class="research-filter" id="research-filter" aria-label="Filter papers by topic and status">
-    <span class="filter-label">Filter</span>
-    <div class="filter-group">
-      <button type="button" class="filter-chip" data-group="category" data-tag="experience-memory" aria-pressed="false">01 Experience &amp; Memory</button>
-      <button type="button" class="filter-chip" data-group="category" data-tag="beliefs-measurement" aria-pressed="false">02 Beliefs &amp; Measurement</button>
-      <button type="button" class="filter-chip" data-group="category" data-tag="household-adjustment" aria-pressed="false">03 Household Adjustment</button>
-    </div>
-    <span class="filter-div">|</span>
-    <div class="filter-group">
-      <button type="button" class="filter-chip" data-group="field" data-tag="household-finance" aria-pressed="false">Household Finance</button>
-      <button type="button" class="filter-chip" data-group="field" data-tag="behavioral-finance" aria-pressed="false">Behavioral Finance</button>
-      <button type="button" class="filter-chip" data-group="field" data-tag="urban-economics" aria-pressed="false">Urban Economics</button>
-      <button type="button" class="filter-chip" data-group="field" data-tag="chinese-economy" aria-pressed="false">Chinese Economy</button>
-    </div>
-    <span class="filter-div">|</span>
-    <div class="filter-group">
-      <button type="button" class="filter-chip" data-group="status" data-tag="working-paper" aria-pressed="false">Working Paper</button>
-      <button type="button" class="filter-chip" data-group="status" data-tag="work-in-progress" aria-pressed="false">Work in Progress</button>
-    </div>
-    <button type="button" class="filter-clear" id="filter-clear" hidden>&times; clear</button>
-    <span class="filter-count" id="filter-count"></span>
+  <div class="research-heading">
+    <div><a href="#home" class="byline">Tai Lo Yeung</a><h1>Research</h1></div>
+    <div class="research-contact"><a href="CV.pdf?v=20261221">Curriculum vitae <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"/></svg></a><a href="mailto:tai.lo.yeung@usi.ch"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg> Email</a></div>
   </div>
-
-  <div class="paper-list" id="paper-list">
-
-<!-- Paper 1 -->
-      <article class="paper-card" data-tag="┌─ [01] ──" data-tags="beliefs-measurement household-adjustment household-finance behavioral-finance working-paper" aria-labelledby="paper-risk-title">
-        <div class="paper-top">
-          <div class="paper-marker">[01]</div>
-          <div class="paper-jel">JEL &nbsp;C18 &middot; D14 &middot; G11 &middot; J31</div>
-          <div class="paper-badges"><span class="badge badge-draft">JMP</span></div>
+  <div id="research-filter" class="facets" aria-label="Filter papers by topic and status">
+    <div class="facet-row">
+      <button class="all-papers" type="button" aria-pressed="true">All papers</button>
+      <button aria-pressed="false" class="filter-chip" data-group="status" data-tag="working-paper" type="button">Working papers</button>
+<button aria-pressed="false" class="filter-chip" data-group="status" data-tag="work-in-progress" type="button">Work in progress</button>
+      <button id="filter-clear" type="button" hidden>Clear ×</button>
+      <span id="filter-count" aria-live="polite"></span>
+      <button id="more-filters" type="button" aria-controls="subjects" aria-expanded="false"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h3m4 0h11M3 17h11m4 0h3M10 7a2 2 0 1 0-4 0 2 2 0 0 0 4 0M18 17a2 2 0 1 0-4 0 2 2 0 0 0 4 0"/></svg> Filters</button>
+    </div>
+    <div id="subjects" hidden>
+      <div><strong>Topics</strong><button aria-pressed="false" class="filter-chip" data-group="category" data-tag="experience-memory" type="button">Experience &amp; Memory</button>
+<button aria-pressed="false" class="filter-chip" data-group="category" data-tag="beliefs-measurement" type="button">Beliefs &amp; Measurement</button>
+<button aria-pressed="false" class="filter-chip" data-group="category" data-tag="household-adjustment" type="button">Household Adjustment</button></div>
+      <div><strong>Fields</strong><button aria-pressed="false" class="filter-chip" data-group="field" data-tag="household-finance" type="button">Household Finance</button>
+<button aria-pressed="false" class="filter-chip" data-group="field" data-tag="behavioral-finance" type="button">Behavioral Finance</button>
+<button aria-pressed="false" class="filter-chip" data-group="field" data-tag="urban-economics" type="button">Urban Economics</button>
+<button aria-pressed="false" class="filter-chip" data-group="field" data-tag="chinese-economy" type="button">Chinese Economy</button></div>
+    </div>
+  </div>
+  <div id="paper-list">
+<article class="paper-card entry" data-tags="beliefs-measurement household-adjustment household-finance behavioral-finance working-paper" aria-labelledby="paper-risk-title" data-commit="0d8227a" data-reason="Updated paper, appendix, slides and figures">
+      <div class="summary-grid">
+        <div class="summary-copy">
+          <div class="entry-meta"><span class="index-num">01</span><span class="entry-type">Job market paper</span><time datetime="2026-10-24" title="Last website update">Updated 24 Oct 2026</time></div>
           <h3 class="paper-title" id="paper-risk-title">
             Asymmetric Labor Income Risk and Stock Market Participation: Evidence from the US
           </h3>
-          <div class="paper-finding">Upside earnings opportunities predict starting stock-market participation beyond mean growth, variance, and measured resources; a life-cycle model links participation to realized earnings and saving responses to anticipated income.</div>
-
-          <div class="paper-links">
-            <a href="Asymmetric_Labor_Income_Risk_Submission.pdf" target="_blank" rel="noopener" class="link-primary">Download PDF</a>
-            <span class="sep">|</span>
-            <a href="Beyond_Variance_Slides.pdf" target="_blank" rel="noopener">Slides</a>
-            <span class="sep">|</span>
-            <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5346814" target="_blank" rel="noopener">SSRN</a>
-            <span class="sep">|</span>
-            <a href="Asymmetric_Labor_Income_Risk_Online_Appendix.pdf" target="_blank" rel="noopener">Online Appendix (PDF)</a>
-          </div>
-
-          <button class="toggle-abstract" type="button" aria-expanded="false">
-            Show Abstract
-          </button>
-
-          <div class="abstract-text" hidden>
-            <p><strong>Abstract:</strong> I document that upside earnings opportunities predict stock market participation among initial nonholders, beyond mean earnings growth, total variance and measured household resources. I measure earnings distributions in historical Current Population Survey records and link them to subsequent portfolio transitions in the Survey of Income and Program Participation. A one-standard-deviation increase in upside composition predicts 1.6 percentage points more entry into stocks and mutual funds, nearly one fifth of the sample entry rate. The association extends to entry followed by ownership at two subsequent annual observations. The result concerns asymmetry in the earnings distribution, rather than its covariance with stock returns. A standard participation-cost model shows how favorable realizations can finance entry even at unchanged mean and variance. In an estimated life-cycle model, measured earnings dynamics strengthen the relationship between composition and entry relative to pooled dynamics, without targeting that relationship, mainly through differences in resources available to invest. Controlled experiments show why immediate entry and later access need not move together: the anticipated earnings distribution changes saving and the resources available for future participation.</p>
-          </div>
-
-          <div class="paper-meta">
-            <span class="meta-label">Presented at:</span>
-            <span class="meta-text">
-              Fourth Georgia Tech &ndash; Atlanta Fed Household Finance Conference (Georgia Tech, 2026), AFA 2026 (Philadelphia, 2026),
+    <div class="finding">Upside earnings opportunities predict starting stock-market participation beyond mean growth, variance, and measured resources; a life-cycle model links participation to realized earnings and saving responses to anticipated income.</div><div class="resources"><a class="download" href="Asymmetric_Labor_Income_Risk_Submission.pdf" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="16"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"></path></svg>Download PDF</a><a href="Beyond_Variance_Slides.pdf" rel="noopener" target="_blank">Slides</a><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5346814" rel="noopener" target="_blank">SSRN<svg aria-hidden="true" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M5 19 19 5M6 5h13v13"></path></svg></a><a href="Asymmetric_Labor_Income_Risk_Online_Appendix.pdf" rel="noopener" target="_blank">Online Appendix (PDF)</a><button type="button" data-expand="abstract-01" aria-expanded="false" aria-controls="abstract-01">Abstract</button><button type="button" data-expand="meta-01" aria-expanded="false" aria-controls="meta-01">Presentations</button><button type="button" data-expand="cite-01" aria-expanded="false" aria-controls="cite-01">Cite</button></div></div><button class="paper-thumb" type="button" aria-haspopup="dialog" aria-label="Open figures for Asymmetric Labor Income Risk and Stock Market Participation: Evidence from the US">
+        <img src="plot/jmp_portfolio_margins.png" alt="" loading="lazy">
+        <span>4 figures <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10V5h5m4 0h5v5m0 4v5h-5m-4 0H5v-5"/></svg></span></button></div><div class="abstract-text" hidden="" id="abstract-01">
+<p><strong>Abstract:</strong> I document that upside earnings opportunities predict stock market participation among initial nonholders, beyond mean earnings growth, total variance and measured household resources. I measure earnings distributions in historical Current Population Survey records and link them to subsequent portfolio transitions in the Survey of Income and Program Participation. A one-standard-deviation increase in upside composition predicts 1.6 percentage points more entry into stocks and mutual funds, nearly one fifth of the sample entry rate. The association extends to entry followed by ownership at two subsequent annual observations. The result concerns asymmetry in the earnings distribution, rather than its covariance with stock returns. A standard participation-cost model shows how favorable realizations can finance entry even at unchanged mean and variance. In an estimated life-cycle model, measured earnings dynamics strengthen the relationship between composition and entry relative to pooled dynamics, without targeting that relationship, mainly through differences in resources available to invest. Controlled experiments show why immediate entry and later access need not move together: the anticipated earnings distribution changes saving and the resources available for future participation.</p>
+<p class="jel">JEL C18 · D14 · G11 · J31</p></div><div id="meta-01" class="more-info" hidden><p><span class="meta-text">
+              Fourth Georgia Tech – Atlanta Fed Household Finance Conference (Georgia Tech, 2026), AFA 2026 (Philadelphia, 2026),
               19th International Behavioural Finance Conference (Booth School of Business, 2025),
               14th International Moscow Finance Conference (HSE Moscow, 2025),
               SFI PhD Student Workshop (University of Zurich, 2025),
@@ -296,286 +253,167 @@
               2nd Workshop on Applied Macroeconomics and Monetary Policy (University of St. Gallen, 2024),
               RES PhD Conference 2024 (University of Portsmouth, 2024),
               USI IdEP Brown Bag (USI, 2023, 2024, 2025)
-            </span>
-          </div>
-        </div>
-
-        <details class="paper-figs">
-          <summary><span class="label">Show Figures</span></summary>
-          <div class="paper-figs-grid">
-            <figure class="figure-card">
-              <img src="plot/jmp_portfolio_margins.png" alt="Stock-market participation and subsequent risky shares by initial ownership. A source-standard-deviation increase in upside composition predicts 1.60 percentage points more entry, defined as starting participation among initial nonholders, controlling for mean earnings growth, variance, and measured resources." width="2200" height="1000" loading="lazy">
-              <figcaption>Upside earnings opportunities predict starting participation beyond mean growth, variance, and measured resources. Bars show 95% clustered confidence intervals.</figcaption>
-            </figure>
-            <figure class="figure-card">
-              <img src="plot/jmp_opportunity_gradients.png" alt="Data and model entry gradients for the upper and lower earnings tails, with earnings-law and decision-rule contributions. Both cell and pooled laws allow asymmetric earnings. Cell-specific adjustments turn the upper-tail gradient positive and strengthen the negative lower-tail gradient, mainly through the resources and earnings states reached before entry. Model magnitudes remain below the data; the accounting is not causal mediation." width="2200" height="928" loading="lazy">
-              <figcaption>Cell-specific earnings laws strengthen opposing entry gradients, mainly through realized resources. Model magnitudes remain smaller than in the data.</figcaption>
-            </figure>
-            <figure class="figure-card">
-              <img src="plot/jmp_duration_entry.png" alt="Changes from baseline in cumulative first entry after controlled upside and downside earnings-composition shocks of different durations, at fixed conditional expected disposable earnings and dollar variance. Cumulative first entry counts initial nonholders who have entered at least once, regardless of later exit. The five-year upside difference turns negative; the working-life difference is near zero after ten years. A declining difference does not mean the cumulative share itself declines." width="2200" height="737" loading="lazy">
-              <figcaption>Relative to baseline, five-year upside eventually lowers cumulative first entry; the working-life response is near zero after ten years. Model illustration.</figcaption>
-            </figure>
-            <figure class="figure-card">
-              <img src="plot/jmp_duration_wealth.png" alt="Financial wealth paths after controlled earnings-composition changes of different durations. Working-life upside lowers buffer saving for longer and produces a larger wealth shortfall than a five-year change; downside produces the opposite pattern. Effects are illustrative, not an empirical fit." width="2200" height="737" loading="lazy">
-              <figcaption>Persistent upside lowers buffer saving for longer and produces a larger wealth shortfall. Controlled model illustrations, not fitted empirical magnitudes.</figcaption>
-            </figure>
-          </div>
-        </details>
-      </article>
-
-      <article class="paper-card" data-tag="┌─ [02] ──" data-tags="experience-memory household-adjustment household-finance behavioral-finance working-paper" aria-labelledby="paper-fear-title">
-        <div class="paper-top">
-          <div class="paper-marker">[02]</div>
-          <div class="paper-jel">JEL &nbsp;D14 &middot; D91 &middot; G11 &middot; G14 &middot; G41</div>
-          <div class="paper-badges"><span class="badge badge-draft">WORKING PAPER</span><span class="badge badge-coauth">w/4</span></div>
-          <h3 class="paper-title" id="paper-fear-title">
-            Navigating Through Fear and Greed: The Experience-Driven Disposition Effect
-          </h3>
-
-          <div class="paper-finding">Past realized losses are associated with a stronger disposition effect and gains with a weaker one; a memory-based model offers an explanation through cue-dependent recall.</div>
-
-          <div class="paper-links">
-            <a href="Fear_and_Greed.pdf" target="_blank" rel="noopener" class="link-primary">Download PDF</a>
-            <span class="sep">|</span>
-            <a href="FG_SLIDES.pdf" target="_blank" rel="noopener">Slides</a>
-            <span class="sep">|</span>
-            <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5290196" target="_blank" rel="noopener">SSRN</a>
-          </div>
-
-          <div class="paper-authors">
+            </span></p></div><div id="cite-01" class="more-info citation" hidden><p>Yeung, Tai Lo. 2026. “Asymmetric Labor Income Risk and Stock Market Participation: Evidence from the US.” Working paper.</p><button type="button" class="copy-citation">Copy citation</button></div><details class="paper-figs">
+<summary><span class="label">Show Figures</span></summary>
+<div class="paper-figs-grid">
+<figure class="figure-card">
+<img alt="Stock-market participation and subsequent risky shares by initial ownership. A source-standard-deviation increase in upside composition predicts 1.60 percentage points more entry, defined as starting participation among initial nonholders, controlling for mean earnings growth, variance, and measured resources." height="1000" loading="lazy" src="plot/jmp_portfolio_margins.png" width="2200"/>
+<figcaption>Upside earnings opportunities predict starting participation beyond mean growth, variance, and measured resources. Bars show 95% clustered confidence intervals.</figcaption>
+</figure>
+<figure class="figure-card">
+<img alt="Data and model entry gradients for the upper and lower earnings tails, with earnings-law and decision-rule contributions. Both cell and pooled laws allow asymmetric earnings. Cell-specific adjustments turn the upper-tail gradient positive and strengthen the negative lower-tail gradient, mainly through the resources and earnings states reached before entry. Model magnitudes remain below the data; the accounting is not causal mediation." height="928" loading="lazy" src="plot/jmp_opportunity_gradients.png" width="2200"/>
+<figcaption>Cell-specific earnings laws strengthen opposing entry gradients, mainly through realized resources. Model magnitudes remain smaller than in the data.</figcaption>
+</figure>
+<figure class="figure-card">
+<img alt="Changes from baseline in cumulative first entry after controlled upside and downside earnings-composition shocks of different durations, at fixed conditional expected disposable earnings and dollar variance. Cumulative first entry counts initial nonholders who have entered at least once, regardless of later exit. The five-year upside difference turns negative; the working-life difference is near zero after ten years. A declining difference does not mean the cumulative share itself declines." height="737" loading="lazy" src="plot/jmp_duration_entry.png" width="2200"/>
+<figcaption>Relative to baseline, five-year upside eventually lowers cumulative first entry; the working-life response is near zero after ten years. Model illustration.</figcaption>
+</figure>
+<figure class="figure-card">
+<img alt="Financial wealth paths after controlled earnings-composition changes of different durations. Working-life upside lowers buffer saving for longer and produces a larger wealth shortfall than a five-year change; downside produces the opposite pattern. Effects are illustrative, not an empirical fit." height="737" loading="lazy" src="plot/jmp_duration_wealth.png" width="2200"/>
+<figcaption>Persistent upside lowers buffer saving for longer and produces a larger wealth shortfall. Controlled model illustrations, not fitted empirical magnitudes.</figcaption>
+</figure>
+</div>
+</details>
+    </article>
+<article class="paper-card entry" data-tags="experience-memory household-adjustment household-finance behavioral-finance working-paper" aria-labelledby="paper-fear-title" data-commit="73e9e77" data-reason="Revised paper and abstract">
+      <div class="summary-grid">
+        <div class="summary-copy">
+          <div class="entry-meta"><span class="index-num">02</span><span class="entry-type">Working paper</span><time datetime="2026-10-29" title="Last website update">Updated 29 Oct 2026</time></div>
+          <h3 class="paper-title" id="paper-fear-title">Navigating Through Fear and Greed: <span class="title-line">The Experience-Driven Disposition Effect</span></h3>
+    <div class="authors">
             with Rong Liu (TJU),
-            <a href="https://finance.wharton.upenn.edu/~jwachter/" target="_blank" rel="noopener">Jessica Wachter</a> (Wharton),
-            <a href="https://psychology.sas.upenn.edu/people/michael-kahana" target="_blank" rel="noopener">Michael Kahana</a> (UPenn)
-            and <a href="https://come.tju.edu.cn/info/1552/5844.htm" target="_blank" rel="noopener">Yongjie Zhang</a> (TJU)
-          </div>
-
-          <button class="toggle-abstract" type="button" aria-expanded="false">
-            Show Abstract
-          </button>
-
-          <div class="abstract-text" hidden>
-            <p><strong>Abstract:</strong> Using transaction-level data on 189,530 Chinese retail investors over the 2013–2016 boom and bust, we measure experience as counts of large realized gains and losses and examine how these counts relate to the disposition effect, the tendency to sell winners and hold losers. A two-standard-deviation increase in losing experience raises the winner–loser sale gap by 23% of the gap at zero measured experience. The corresponding increase in winning experience lowers it by 21%. In calibrated simulations with selling rules that do not respond directly to experience, the mean loss-side interaction is negative or close to zero. We develop a memory model in which similarity-weighted recall guides selling. Realizing gains and losses changes the episodes reached by the ownership cue, linking past outcomes and subsequent selling without changes in preferences.</p>
-          </div>
-
-          <div class="paper-meta">
-            <span class="meta-label">Presented at:</span>
-            <span class="meta-text">Finance Brownbag (University of Bristol, 2026), Workshop on Cognitive Economics (University of Zurich, 2026), SFS Cavalcade North America (University of Virginia, 2026), Memory, Beliefs, and Choice (MBC) (University of Pennsylvania, 2025), USI IdEP Brown Bag (USI, 2024)</span>
-          </div>
-        </div>
-
-        <details class="paper-figs">
-          <summary><span class="label">Show Figures</span></summary>
-          <div class="paper-figs-grid">
-            <figure class="figure-card">
-              <img src="plot/fear_greed_thresholds.png"
-                   alt="Gain-by-loss and gain-by-win interaction coefficients across 5% to 30% return thresholds, opposite in sign throughout"
-                   loading="lazy" width="2924" height="1733">
-              <figcaption>Accumulated losses and gains are associated with opposite changes in the disposition effect.</figcaption>
-            </figure>
-          </div>
-        </details>
-      </article>
-
-      <article class="paper-card" data-tag="┌─ [03] ──" data-tags="beliefs-measurement household-adjustment household-finance urban-economics chinese-economy working-paper" aria-labelledby="paper-wpsc-title">
-        <div class="paper-top">
-          <div class="paper-marker">[03]</div>
-          <div class="paper-jel">JEL &nbsp;G12 &middot; G14 &middot; R21 &middot; R31</div>
-          <div class="paper-badges"><span class="badge badge-draft">WORKING PAPER</span></div>
+            <a href="https://finance.wharton.upenn.edu/~jwachter/" rel="noopener" target="_blank">Jessica Wachter</a> (Wharton),
+            <a href="https://psychology.sas.upenn.edu/people/michael-kahana" rel="noopener" target="_blank">Michael Kahana</a> (UPenn)
+            and <a href="https://come.tju.edu.cn/info/1552/5844.htm" rel="noopener" target="_blank">Yongjie Zhang</a> (TJU)
+          </div><div class="finding">Past realized losses are associated with a stronger disposition effect and gains with a weaker one; a memory-based model offers an explanation through cue-dependent recall.</div><div class="resources"><a class="download" href="Fear_and_Greed.pdf" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="16"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"></path></svg>Download PDF</a><a href="FG_SLIDES.pdf" rel="noopener" target="_blank">Slides</a><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5290196" rel="noopener" target="_blank">SSRN<svg aria-hidden="true" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="15"><path d="M5 19 19 5M6 5h13v13"></path></svg></a><button type="button" data-expand="abstract-02" aria-expanded="false" aria-controls="abstract-02">Abstract</button><button type="button" data-expand="meta-02" aria-expanded="false" aria-controls="meta-02">Presentations</button><button type="button" data-expand="cite-02" aria-expanded="false" aria-controls="cite-02">Cite</button></div></div><button class="paper-thumb" type="button" aria-haspopup="dialog" aria-label="Open figures for Navigating Through Fear and Greed: The Experience-Driven Disposition Effect">
+        <img src="plot/fear_greed_thresholds.png" alt="" loading="lazy">
+        <span>1 figure <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10V5h5m4 0h5v5m0 4v5h-5m-4 0H5v-5"/></svg></span></button></div><div class="abstract-text" hidden="" id="abstract-02">
+<p><strong>Abstract:</strong> Using transaction-level data on 189,530 Chinese retail investors over the 2013–2016 boom and bust, we measure experience as counts of large realized gains and losses and examine how these counts relate to the disposition effect, the tendency to sell winners and hold losers. A two-standard-deviation increase in losing experience raises the winner–loser sale gap by 23% of the gap at zero measured experience. The corresponding increase in winning experience lowers it by 21%. In calibrated simulations with selling rules that do not respond directly to experience, the mean loss-side interaction is negative or close to zero. We develop a memory model in which similarity-weighted recall guides selling. Realizing gains and losses changes the episodes reached by the ownership cue, linking past outcomes and subsequent selling without changes in preferences.</p>
+<p class="jel">JEL D14 · D91 · G11 · G14 · G41</p></div><div id="meta-02" class="more-info" hidden><p><span class="meta-text">Finance Brownbag (University of Bristol, 2026), Workshop on Cognitive Economics (University of Zurich, 2026), SFS Cavalcade North America (University of Virginia, 2026), Memory, Beliefs, and Choice (MBC) (University of Pennsylvania, 2025), USI IdEP Brown Bag (USI, 2024)</span></p></div><div id="cite-02" class="more-info citation" hidden><p>Yeung, Tai Lo, Rong Liu, Jessica Wachter, Michael Kahana, and Yongjie Zhang. 2026. “Navigating Through Fear and Greed: The Experience-Driven Disposition Effect.” Working paper.</p><button type="button" class="copy-citation">Copy citation</button></div><details class="paper-figs">
+<summary><span class="label">Show Figures</span></summary>
+<div class="paper-figs-grid">
+<figure class="figure-card">
+<img alt="Gain-by-loss and gain-by-win interaction coefficients across 5% to 30% return thresholds, opposite in sign throughout" height="1733" loading="lazy" src="plot/fear_greed_thresholds.png" width="2924"/>
+<figcaption>Accumulated losses and gains are associated with opposite changes in the disposition effect.</figcaption>
+</figure>
+</div>
+</details>
+    </article>
+<article class="paper-card entry" data-tags="beliefs-measurement household-adjustment household-finance urban-economics chinese-economy working-paper" aria-labelledby="paper-wpsc-title" data-commit="7f32e76" data-reason="Updated AYEW presentation listing">
+      <div class="summary-grid">
+        <div class="summary-copy">
+          <div class="entry-meta"><span class="index-num">03</span><span class="entry-type">Working paper</span><time datetime="2026-11-11" title="Last website update">Updated 11 Nov 2026</time></div>
           <h3 class="paper-title" id="paper-wpsc-title">When Price Stops Clearing: Valuation Disagreement and Housing Illiquidity</h3>
-
-          <div class="paper-finding">Larger asking-price deviations are associated with slower sales, more online saves, and fewer viewings; a search model links valuation difficulty to housing illiquidity.</div>
-
-          <div class="paper-links">
-            <a href="When_Price_Stops_Clearing.pdf?v=20261107" target="_blank" rel="noopener" class="link-primary">Download PDF</a>
-          </div>
-
-          <button class="toggle-abstract" type="button" aria-expanded="false">
-            Show Abstract
-          </button>
-
-          <div class="abstract-text" hidden>
-            <p><strong>Abstract:</strong> How does difficulty valuing a home affect its sale price and time on market? Using Beijing resale records, I measure valuation difficulty by asking-price deviations from a benchmark for nearby homes with similar observed characteristics. Among recorded sales, moving from the smallest to the largest deviation within a community and month is associated with about five percent longer selling time. More users save these listings online, yet the homes receive fewer in-person viewings. A search model provides an interpretation: less reliable information reduces risk-averse buyers&#x27; willingness to pay, while greater disagreement encourages sellers to wait for a high offer. The model also shows when disagreement weakens the effect of a small price cut on agreement. The paper connects valuation risk to the selling process: disagreement can lengthen the search for a buyer rather than simply raise the sale price, and more online attention need not lead to an easier sale.</p>
-          </div>
-          <div class="paper-meta">
-            <span class="meta-label">Presented at:</span>
-            <span class="meta-text">Applied Young Economists&rsquo; Webinar (AYEW, 2026), Rising Scholar Conference in Finance (University of Zurich, 2026), UEA Summer School (LSE, 2026), USI IdEP Brown Bag (USI, 2024)</span>
-          </div>
-        </div>
-
-        <details class="paper-figs">
-          <summary><span class="label">Show Figures</span></summary>
-          <div class="paper-figs-grid">
-            <figure class="figure-card">
-              <img src="plot/wpsc_price_slopes.png" alt="Relative asking-price slopes for an indicator of a sufficiently precise recorded transaction date within thirteen weeks of posting, among completed transactions. Slopes are flatter in higher-dispersion markets. Panels use log-price and local standard-deviation units; whiskers show plus or minus one standard error. These are associations, not causal price-cut effects or sale probabilities." width="2200" height="1115" loading="lazy">
-              <figcaption>Asking-price slopes are flatter in higher-dispersion markets. The outcome is a recorded-date indicator, not sale probability; whiskers show one standard error.</figcaption>
-            </figure>
-          </div>
-        </details>
-      </article>
-
-      <article class="paper-card" data-tag="┌─ WIP ──" data-tags="experience-memory household-adjustment household-finance behavioral-finance work-in-progress" aria-labelledby="paper-whose-loss-title">
-        <div class="paper-top">
-          <div class="paper-jel">JEL &nbsp;G11 &middot; G40 &middot; G41 &middot; G51 &middot; D14 &middot; D91</div>
-          <div class="paper-badges"><span class="badge badge-draft">WORK IN PROGRESS</span><span class="badge badge-coauth">w/1</span></div>
+    <div class="finding">Larger asking-price deviations are associated with slower sales, more online saves, and fewer viewings; a search model links valuation difficulty to housing illiquidity.</div><div class="resources"><a class="download" href="When_Price_Stops_Clearing.pdf?v=20261107" rel="noopener" target="_blank"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="16"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"></path></svg>Download PDF</a><button type="button" data-expand="abstract-03" aria-expanded="false" aria-controls="abstract-03">Abstract</button><button type="button" data-expand="meta-03" aria-expanded="false" aria-controls="meta-03">Presentations</button><button type="button" data-expand="cite-03" aria-expanded="false" aria-controls="cite-03">Cite</button></div></div><button class="paper-thumb" type="button" aria-haspopup="dialog" aria-label="Open figures for When Price Stops Clearing: Valuation Disagreement and Housing Illiquidity">
+        <img src="plot/wpsc_price_slopes.png" alt="" loading="lazy">
+        <span>1 figure <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10V5h5m4 0h5v5m0 4v5h-5m-4 0H5v-5"/></svg></span></button></div><div class="abstract-text" hidden="" id="abstract-03">
+<p><strong>Abstract:</strong> How does difficulty valuing a home affect its sale price and time on market? Using Beijing resale records, I measure valuation difficulty by asking-price deviations from a benchmark for nearby homes with similar observed characteristics. Among recorded sales, moving from the smallest to the largest deviation within a community and month is associated with about five percent longer selling time. More users save these listings online, yet the homes receive fewer in-person viewings. A search model provides an interpretation: less reliable information reduces risk-averse buyers' willingness to pay, while greater disagreement encourages sellers to wait for a high offer. The model also shows when disagreement weakens the effect of a small price cut on agreement. The paper connects valuation risk to the selling process: disagreement can lengthen the search for a buyer rather than simply raise the sale price, and more online attention need not lead to an easier sale.</p>
+<p class="jel">JEL G12 · G14 · R21 · R31</p></div><div id="meta-03" class="more-info" hidden><p><span class="meta-text">Applied Young Economists’ Webinar (AYEW, 2026), Rising Scholar Conference in Finance (University of Zurich, 2026), UEA Summer School (LSE, 2026), USI IdEP Brown Bag (USI, 2024)</span></p></div><div id="cite-03" class="more-info citation" hidden><p>Yeung, Tai Lo. 2026. “When Price Stops Clearing: Valuation Disagreement and Housing Illiquidity.” Working paper.</p><button type="button" class="copy-citation">Copy citation</button></div><details class="paper-figs">
+<summary><span class="label">Show Figures</span></summary>
+<div class="paper-figs-grid">
+<figure class="figure-card">
+<img alt="Relative asking-price slopes for an indicator of a sufficiently precise recorded transaction date within thirteen weeks of posting, among completed transactions. Slopes are flatter in higher-dispersion markets. Panels use log-price and local standard-deviation units; whiskers show plus or minus one standard error. These are associations, not causal price-cut effects or sale probabilities." height="1115" loading="lazy" src="plot/wpsc_price_slopes.png" width="2200"/>
+<figcaption>Asking-price slopes are flatter in higher-dispersion markets. The outcome is a recorded-date indicator, not sale probability; whiskers show one standard error.</figcaption>
+</figure>
+</div>
+</details>
+    </article>
+<article class="paper-card entry" data-tags="experience-memory household-adjustment household-finance behavioral-finance work-in-progress" aria-labelledby="paper-whose-loss-title" data-commit="c76733b" data-reason="Renamed project">
+      <div class="summary-grid">
+        <div class="summary-copy">
+          <div class="entry-meta"><span class="index-num">04</span><span class="entry-type">Work in progress</span><time datetime="2026-10-14" title="Last website update">Updated 14 Oct 2026</time></div>
           <h3 class="paper-title" id="paper-whose-loss-title">Not My Mistake</h3>
-          <div class="paper-authors">with <a href="https://www.chaojieliu.com/my-research" target="_blank" rel="noopener">Chaojie (Jay) Liu</a> (Bristol)</div>
-
-          <div class="paper-finding">Preliminary evidence compares the same investor across self-directed and robo-advised accounts, asking whether who chose the holdings changes how a gain or loss is acted upon.</div>
-        </div>
-      </article>
-
-      <article class="paper-card" data-tag="┌─ WIP ──" data-tags="experience-memory household-adjustment household-finance work-in-progress" aria-labelledby="paper-coldstart-title">
-        <div class="paper-top">
-          <div class="paper-jel">JEL &nbsp;D14 &middot; D13 &middot; E21 &middot; J16 &middot; J21</div>
-          <div class="paper-badges"><span class="badge badge-draft">WORK IN PROGRESS</span></div>
-          <h3 class="paper-title" id="paper-coldstart-title">Scarred Balance Sheets: Labor-Market Entry and Women&#x27;s Own Financial Buffers in Japan</h3>
-          <div class="paper-meta">
-            <span class="meta-label">Data:</span>
-            <span class="meta-text">Panel Data Research Center (PDRC) at Keio University, Project ID: 10446</span>
-          </div>
-
-          <div class="paper-finding">Weaker entry labor markets are associated with smaller personal financial buffers among Japanese women; separate national-cohort evidence links weaker entry conditions to more household saving for common, child, and other purposes.</div>
-
-          <!-- PDF and SSRN links withheld until this paper is sent out for review. -->
-
-          <button class="toggle-abstract" type="button" aria-expanded="false">
-            Show Abstract
-          </button>
-
-          <div class="abstract-text" hidden>
-            <p><strong>Abstract:</strong> Early labor markets can leave a financial legacy that later earnings alone do not reveal. I study women&#x27;s own deposits and securities over 29 waves of the Japanese Panel Survey of Consumers, using a consistent measure before and after marriage. Comparing childhood prefectures within predicted-entry cohorts, a one-standard-deviation weaker local market is associated with about 150,000 yen less in later personal assets, ten percent of the mean. Deposits account for almost all of the difference. The estimate remains about 145,000 yen when asset observations do not require an income report. Schooling-independent exposure averaged over ages 18, 20 and 22 also predicts personal balances and regular employment during these ages. A separate national-cohort comparison links weaker entry markets to more household saving for common, child and other purposes, with a larger absolute response than spouse-designated saving. The findings distinguish women&#x27;s personal asset accumulation from household saving purposes. Early earning opportunities provide a possible link, although the available income and asset-growth evidence does not isolate the mechanism.</p>
-          </div>
-
-          <div class="paper-meta">
-            <span class="meta-label">Data:</span>
-            <span class="meta-text">Japanese Panel Survey of Consumers (JPSC), Panel Data Research Center at Keio University</span>
-          </div>
-        </div>
-
-        <details class="paper-figs">
-          <summary><span class="label">Show Figures</span></summary>
-          <div class="paper-figs-grid">
-            <figure class="figure-card">
-              <img src="plot/coldstart_asset_distribution.png" alt="Entry conditions and the distribution of women’s own financial assets. Each point estimates the association with holding at least the asset threshold shown; bars are pointwise 95% normal-reference intervals with childhood-prefecture-clustered standard errors. These are asset thresholds, not event time." loading="lazy">
-              <figcaption>Entry conditions and the distribution of women’s own financial assets. Each point estimates the association with holding at least the asset threshold shown; bars are pointwise 95% normal-reference intervals with childhood-prefecture-clustered standard errors. These are asset thresholds, not event time.</figcaption>
-            </figure>
-          </div>
-        </details>
-      </article>
-
-      <article class="paper-card" data-tag="┌─ WIP ──" data-tags="household-adjustment household-finance work-in-progress" aria-labelledby="paper-insurance-title">
-        <div class="paper-top">
-          <div class="paper-jel">JEL &nbsp;H55 &middot; J22 &middot; J32 &middot; J38</div>
-          <div class="paper-badges"><span class="badge badge-draft">WORK IN PROGRESS</span><span class="badge badge-coauth">w/1</span></div>
+    <div class="authors">with <a href="https://www.chaojieliu.com/my-research" rel="noopener" target="_blank">Chaojie (Jay) Liu</a> (Bristol)</div><div class="finding">Preliminary evidence compares the same investor across self-directed and robo-advised accounts, asking whether who chose the holdings changes how a gain or loss is acted upon.</div><div class="resources"></div></div></div><p class="jel">JEL G11 · G40 · G41 · G51 · D14 · D91</p>
+    </article>
+<article class="paper-card entry" data-tags="experience-memory household-adjustment household-finance work-in-progress" aria-labelledby="paper-coldstart-title" data-commit="2ae808a" data-reason="Updated personal buffer results">
+      <div class="summary-grid">
+        <div class="summary-copy">
+          <div class="entry-meta"><span class="index-num">05</span><span class="entry-type">Work in progress</span><time datetime="2026-11-07" title="Last website update">Updated 7 Nov 2026</time></div>
+          <h3 class="paper-title" id="paper-coldstart-title">Scarred Balance Sheets: Labor-Market Entry and Women's Own Financial Buffers in Japan</h3>
+    <div class="finding">Weaker entry labor markets are associated with smaller personal financial buffers among Japanese women; separate national-cohort evidence links weaker entry conditions to more household saving for common, child, and other purposes.</div><div class="resources"><button type="button" data-expand="abstract-05" aria-expanded="false" aria-controls="abstract-05">Abstract</button><button type="button" data-expand="meta-05" aria-expanded="false" aria-controls="meta-05">Data</button></div></div><button class="paper-thumb" type="button" aria-haspopup="dialog" aria-label="Open figures for Scarred Balance Sheets: Labor-Market Entry and Women&#x27;s Own Financial Buffers in Japan">
+        <img src="plot/coldstart_asset_distribution.png" alt="" loading="lazy">
+        <span>1 figure <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10V5h5m4 0h5v5m0 4v5h-5m-4 0H5v-5"/></svg></span></button></div><div class="abstract-text" hidden="" id="abstract-05">
+<p><strong>Abstract:</strong> Early labor markets can leave a financial legacy that later earnings alone do not reveal. I study women's own deposits and securities over 29 waves of the Japanese Panel Survey of Consumers, using a consistent measure before and after marriage. Comparing childhood prefectures within predicted-entry cohorts, a one-standard-deviation weaker local market is associated with about 150,000 yen less in later personal assets, ten percent of the mean. Deposits account for almost all of the difference. The estimate remains about 145,000 yen when asset observations do not require an income report. Schooling-independent exposure averaged over ages 18, 20 and 22 also predicts personal balances and regular employment during these ages. A separate national-cohort comparison links weaker entry markets to more household saving for common, child and other purposes, with a larger absolute response than spouse-designated saving. The findings distinguish women's personal asset accumulation from household saving purposes. Early earning opportunities provide a possible link, although the available income and asset-growth evidence does not isolate the mechanism.</p>
+<p class="jel">JEL D14 · D13 · E21 · J16 · J21</p></div><div id="meta-05" class="more-info" hidden><p><span class="meta-text">Panel Data Research Center (PDRC) at Keio University, Project ID: 10446</span></p><p><span class="meta-text">Japanese Panel Survey of Consumers (JPSC), Panel Data Research Center at Keio University</span></p></div><details class="paper-figs">
+<summary><span class="label">Show Figures</span></summary>
+<div class="paper-figs-grid">
+<figure class="figure-card">
+<img alt="Entry conditions and the distribution of women’s own financial assets. Each point estimates the association with holding at least the asset threshold shown; bars are pointwise 95% normal-reference intervals with childhood-prefecture-clustered standard errors. These are asset thresholds, not event time." loading="lazy" src="plot/coldstart_asset_distribution.png"/>
+<figcaption>Entry conditions and the distribution of women’s own financial assets. Each point estimates the association with holding at least the asset threshold shown; bars are pointwise 95% normal-reference intervals with childhood-prefecture-clustered standard errors. These are asset thresholds, not event time.</figcaption>
+</figure>
+</div>
+</details>
+    </article>
+<article class="paper-card entry" data-tags="household-adjustment household-finance work-in-progress" aria-labelledby="paper-insurance-title" data-commit="0ff8fc6" data-reason="Updated abstract and figure">
+      <div class="summary-grid">
+        <div class="summary-copy">
+          <div class="entry-meta"><span class="index-num">06</span><span class="entry-type">Work in progress</span><time datetime="2026-09-20" title="Last website update">Updated 20 Sep 2026</time></div>
           <h3 class="paper-title" id="paper-insurance-title">Social Insurance Mandates and Earnings Adjustment: Evidence from Japan</h3>
-          <div class="paper-authors">with Yi Yao (USI)</div>
-          <div class="paper-meta">
-            <span class="meta-label">Data:</span>
-            <span class="meta-text">Panel Data Research Center (PDRC) at Keio University, Project ID: 9763</span>
-          </div>
-          <div class="paper-finding">Adjustment to Japan’s employer insurance mandate differs with prior household coverage: dependent spouses show a larger announcement-to-enforcement decline in earnings-band membership than direct contributors.</div>
-          <!-- PDF and SSRN links withheld until this paper is sent out for review. -->
-          <button class="toggle-abstract" type="button" aria-expanded="false">Show Abstract</button>
-          <div class="abstract-text" hidden>
-            <p><strong>Abstract:</strong> An employer insurance mandate can introduce a new household payment for a dependent spouse while replacing contributions already paid by another worker. We study this distinction in Japan&#x27;s 2016 expansion of employee social insurance using longitudinal data on married part-time women. Employer-size exposure and pension status are fixed before the 2012 announcement. From announcement to enforcement, the large-versus-small-firm gap in membership in the ¥1.06–1.29 million earnings band falls 21.1 percentage points more for dependent spouses than for workers already contributing directly. Separately reported earnings from all jobs yield a 15.4-point estimate. Documented nonenrolled employment at 20 or more weekly hours also declines differentially. The earnings pattern reverses an announcement-period increase; net changes from the earlier baseline are less precisely estimated. Together, the findings document how the timing and distribution of adjustment under an employer mandate differ with workers&#x27; pre-existing household insurance arrangements.</p>
-          </div>
-        </div>
-        <details class="paper-figs">
-          <summary><span class="label">Show Figures</span></summary>
-          <div class="paper-figs-grid">
-            <figure class="figure-card">
-              <img src="plot/social_insurance_main.png" alt="Main-job earnings: annual adjustment and sensitivity of the enforcement-minus-announcement contrast. The earnings-band decline for dependent spouses reverses an announcement-period increase; net changes from the earlier baseline are less precisely estimated." loading="lazy">
-              <figcaption>Main-job earnings: annual adjustment and sensitivity of the enforcement-minus-announcement contrast. The earnings-band decline for dependent spouses reverses an announcement-period increase; net changes from the earlier baseline are less precisely estimated.</figcaption>
-            </figure>
-          </div>
-        </details>
-      </article>
-
-      <article class="paper-card" data-tag="┌─ WIP ──" data-tags="household-adjustment household-finance urban-economics work-in-progress" aria-labelledby="paper-housing-title">
-        <div class="paper-top">
-          <div class="paper-jel">JEL &nbsp;R31 &middot; I28 &middot; D23 &middot; H42</div>
-          <div class="paper-badges"><span class="badge badge-draft">WORK IN PROGRESS</span></div>
+    <div class="authors">with Yi Yao (USI)</div><div class="finding">Adjustment to Japan’s employer insurance mandate differs with prior household coverage: dependent spouses show a larger announcement-to-enforcement decline in earnings-band membership than direct contributors.</div><div class="resources"><button type="button" data-expand="abstract-06" aria-expanded="false" aria-controls="abstract-06">Abstract</button><button type="button" data-expand="meta-06" aria-expanded="false" aria-controls="meta-06">Data</button></div></div><button class="paper-thumb" type="button" aria-haspopup="dialog" aria-label="Open figures for Social Insurance Mandates and Earnings Adjustment: Evidence from Japan">
+        <img src="plot/social_insurance_main.png" alt="" loading="lazy">
+        <span>1 figure <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10V5h5m4 0h5v5m0 4v5h-5m-4 0H5v-5"/></svg></span></button></div><div class="abstract-text" hidden="" id="abstract-06">
+<p><strong>Abstract:</strong> An employer insurance mandate can introduce a new household payment for a dependent spouse while replacing contributions already paid by another worker. We study this distinction in Japan's 2016 expansion of employee social insurance using longitudinal data on married part-time women. Employer-size exposure and pension status are fixed before the 2012 announcement. From announcement to enforcement, the large-versus-small-firm gap in membership in the ¥1.06–1.29 million earnings band falls 21.1 percentage points more for dependent spouses than for workers already contributing directly. Separately reported earnings from all jobs yield a 15.4-point estimate. Documented nonenrolled employment at 20 or more weekly hours also declines differentially. The earnings pattern reverses an announcement-period increase; net changes from the earlier baseline are less precisely estimated. Together, the findings document how the timing and distribution of adjustment under an employer mandate differ with workers' pre-existing household insurance arrangements.</p>
+<p class="jel">JEL H55 · J22 · J32 · J38</p></div><div id="meta-06" class="more-info" hidden><p><span class="meta-text">Panel Data Research Center (PDRC) at Keio University, Project ID: 9763</span></p></div><details class="paper-figs">
+<summary><span class="label">Show Figures</span></summary>
+<div class="paper-figs-grid">
+<figure class="figure-card">
+<img alt="Main-job earnings: annual adjustment and sensitivity of the enforcement-minus-announcement contrast. The earnings-band decline for dependent spouses reverses an announcement-period increase; net changes from the earlier baseline are less precisely estimated." loading="lazy" src="plot/social_insurance_main.png"/>
+<figcaption>Main-job earnings: annual adjustment and sensitivity of the enforcement-minus-announcement contrast. The earnings-band decline for dependent spouses reverses an announcement-period increase; net changes from the earlier baseline are less precisely estimated.</figcaption>
+</figure>
+</div>
+</details>
+    </article>
+<article class="paper-card entry" data-tags="household-adjustment household-finance urban-economics work-in-progress" aria-labelledby="paper-housing-title" data-commit="71843bb" data-reason="Revised timing evidence and abstract">
+      <div class="summary-grid">
+        <div class="summary-copy">
+          <div class="entry-meta"><span class="index-num">07</span><span class="entry-type">Work in progress</span><time datetime="2026-11-12" title="Last website update">Updated 12 Nov 2026</time></div>
           <h3 class="paper-title" id="paper-housing-title">Grandfathering at Sale: School Access and Housing Exchange</h3>
-
-          <div class="paper-finding">After a Beijing reform preserving owners&rsquo; school rights, the key-to-ordinary sales-growth ratio is 30–45% below its historical benchmark, with a corresponding shortfall in floor area exchanged.</div>
-
-          <!-- PDF and SSRN links withheld until this paper is sent out for review. -->
-
-          <button class="toggle-abstract" type="button" aria-expanded="false">
-            Show Abstract
-          </button>
-
-          <div class="abstract-text" hidden>
-            <p><strong>Abstract:</strong> What happens to housing trade when existing owners keep school admission rights that do not pass to new buyers? I study a Beijing reform that preserved eligible owners&#x27; admission rules but changed those for buyers obtaining property titles from January 2019. Using recorded sales linked to prior primary-school assignments, I compare winter-to-spring changes with earlier years. The key-to-ordinary sales-growth ratio is 30–45 percent below its historical benchmark: formerly key-school sales remain roughly flat over three-month windows while ordinary-school sales expand. The relative shortfall also appears in total floor area exchanged. The difference is largest early in the transition and smaller when the rest of the year is included. Transaction prices also suggest relative declines. A model distinguishes changes in buyers&#x27; access from protection of owners who stay, showing why prices alone do not measure the exchange cost of protection.</p>
-          </div>
-
-
-
-
-        </div>
-
-        <details class="paper-figs">
-          <summary><span class="label">Show Figures</span></summary>
-          <div class="paper-figs-grid">
-            <figure class="figure-card">
-              <img src="plot/grandfathering_sales_counts.png?v=20261107" alt="Recorded sales per community in three- and four-month windows around January 2017, 2018, and 2019, for 111 formerly key-school and 102 ordinary-school communities. In the 2019 three-month comparison, formerly key-school sales remain near 2.6 per community while ordinary-school sales rise from 2.3 to 3.2. Counts include zero-sales cells and do not require reported prices." width="2200" height="1426" loading="lazy">
-              <figcaption>Formerly key-school communities miss the ordinary-school group’s seasonal sales expansion around January 2019. Counts include all recorded completions, regardless of price disclosure.</figcaption>
-            </figure>
-            <figure class="figure-card">
-              <img src="plot/grandfathering_timing.png?v=20261107" alt="Monthly sales diverge during the announced transition. Against pooled historical seasons, the cumulative relative sales-growth ratio rises from 0.62 through March to 0.90 through December 2019. Bars show pointwise 95% school-delete-one log-jackknife intervals; the December interval includes one. The narrowing gap does not identify which transactions were delayed or permanently forgone." width="2200" height="1736" loading="lazy">
-              <figcaption>The cumulative sales gap is smaller over the full year. This does not establish compensating later sales or identify permanently lost transactions.</figcaption>
-            </figure>
-            <figure class="figure-card figure-card-wide">
-              <img src="plot/grandfathering_dynamic.png?v=20261112" alt="Pooled one- and two-year historical comparisons of monthly sales in 111 formerly key-school and 102 ordinary-school communities, relative to January–March 2018. Key–ordinary contrasts turn negative in December 2018 and early 2019. Coefficients are in asinh units, not percentages; bars are pointwise 95% school-cluster intervals. The pooled January–March 2019 average survives adjustment across nine phase averages; no individual month survives adjustment across the monthly family. Hatching marks historical observations after announcement, limiting interpretation of the later path." width="2200" height="913" loading="lazy">
-              <figcaption>Relative sales weaken in early 2019 against a pre-announcement reference. The pooled first-quarter average survives adjustment for multiple testing; individual months do not. Intervals are pointwise.</figcaption>
-            </figure>
-          </div>
-        </details>
-      </article>
-
-      <article class="paper-card" data-tag="┌─ WIP ──" data-tags="household-adjustment chinese-economy work-in-progress" aria-labelledby="paper-industrial-title">
-        <div class="paper-top">
-          <div class="paper-jel">JEL &nbsp;J12 &middot; J23 &middot; N35 &middot; O25 &middot; P23</div>
-          <div class="paper-badges"><span class="badge badge-draft">WORK IN PROGRESS</span><span class="badge badge-coauth">w/1</span></div>
-          <h3 class="paper-title" id="paper-industrial-title">Industrial Composition and Marriage Timing in China&rsquo;s Third Front</h3>
-          <div class="paper-authors">with Yi Yao (USI)</div>
-
-          <div class="paper-finding">Heavy-industry exposure is associated with greater young singlehood inside Third Front provinces, but cohort comparisons do not establish a causal effect of the construction campaign.</div>
-
-          <!-- PDF and SSRN links withheld until this paper is sent out for review. -->
-
-          <button class="toggle-abstract" type="button" aria-expanded="false">
-            Show Abstract
-          </button>
-
-          <div class="abstract-text" hidden>
-            <p><strong>Abstract:</strong> Industrial employment can facilitate marriage through stable earnings while delaying household formation when jobs, housing, and residence are allocated together. We study this tension in China&#x27;s Third Front using the 1982, 1990, and 2000 population censuses. In 1982, a 13.7-percentage-point increase in the registered heavy-industry share is associated with a 4.23-point larger gap in never-married rates between ages 20–24 and 30–34 inside designated provinces than elsewhere. Predetermined siting controls reduce the differential to 2.24 points. Retrospective first-marriage histories observed in 2000 yield a similar age profile, and education shares account for 15.5 percent of a comparable young–old gap. However, comparisons of pre-campaign and build-out cohorts do not yield a robust additional marriage shift inside Third Front provinces. The evidence documents a recurring association between industrial composition and young singlehood, rather than a causal effect of the construction campaign. It distinguishes a demographic pattern among residents of industrial places from an effect assigned to people exposed to a particular industrial policy.</p>
-          </div>
-
-          <div class="paper-meta">
-            <span class="meta-label">Presented at:</span>
-            <span class="meta-text">GLO-Guangzhou-2026 (IESR, 2026), USI IdEP Brown Bag (USI, 2026)</span>
-          </div>
-        </div>
-
-        <details class="paper-figs">
-          <summary><span class="label">Show Figure</span></summary>
-          <div class="paper-figs-grid">
-            <figure class="figure-card">
-              <img src="plot/industrial_singlehood.png"
-                   alt="The 1982 resident-stock marriage-age gradient is compared with pseudo-1982 gradients reconstructed from retrospective first-marriage histories in the 2000 census"
-                   loading="lazy" width="2304" height="1152">
-              <figcaption>The 1982 census stock and retrospective first-marriage histories deliver similar point estimates, but they describe differently selected populations.</figcaption>
-            </figure>
-          </div>
-        </details>
-      </article>
-
+    <div class="finding">After a Beijing reform preserving owners’ school rights, the key-to-ordinary sales-growth ratio is 30–45% below its historical benchmark, with a corresponding shortfall in floor area exchanged.</div><div class="resources"><button type="button" data-expand="abstract-07" aria-expanded="false" aria-controls="abstract-07">Abstract</button></div></div><button class="paper-thumb" type="button" aria-haspopup="dialog" aria-label="Open figures for Grandfathering at Sale: School Access and Housing Exchange">
+        <img src="plot/grandfathering_sales_counts.png?v=20261107" alt="" loading="lazy">
+        <span>3 figures <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10V5h5m4 0h5v5m0 4v5h-5m-4 0H5v-5"/></svg></span></button></div><div class="abstract-text" hidden="" id="abstract-07">
+<p><strong>Abstract:</strong> What happens to housing trade when existing owners keep school admission rights that do not pass to new buyers? I study a Beijing reform that preserved eligible owners' admission rules but changed those for buyers obtaining property titles from January 2019. Using recorded sales linked to prior primary-school assignments, I compare winter-to-spring changes with earlier years. The key-to-ordinary sales-growth ratio is 30–45 percent below its historical benchmark: formerly key-school sales remain roughly flat over three-month windows while ordinary-school sales expand. The relative shortfall also appears in total floor area exchanged. The difference is largest early in the transition and smaller when the rest of the year is included. Transaction prices also suggest relative declines. A model distinguishes changes in buyers' access from protection of owners who stay, showing why prices alone do not measure the exchange cost of protection.</p>
+<p class="jel">JEL R31 · I28 · D23 · H42</p></div><details class="paper-figs">
+<summary><span class="label">Show Figures</span></summary>
+<div class="paper-figs-grid">
+<figure class="figure-card">
+<img alt="Recorded sales per community in three- and four-month windows around January 2017, 2018, and 2019, for 111 formerly key-school and 102 ordinary-school communities. In the 2019 three-month comparison, formerly key-school sales remain near 2.6 per community while ordinary-school sales rise from 2.3 to 3.2. Counts include zero-sales cells and do not require reported prices." height="1426" loading="lazy" src="plot/grandfathering_sales_counts.png?v=20261107" width="2200"/>
+<figcaption>Formerly key-school communities miss the ordinary-school group’s seasonal sales expansion around January 2019. Counts include all recorded completions, regardless of price disclosure.</figcaption>
+</figure>
+<figure class="figure-card">
+<img alt="Monthly sales diverge during the announced transition. Against pooled historical seasons, the cumulative relative sales-growth ratio rises from 0.62 through March to 0.90 through December 2019. Bars show pointwise 95% school-delete-one log-jackknife intervals; the December interval includes one. The narrowing gap does not identify which transactions were delayed or permanently forgone." height="1736" loading="lazy" src="plot/grandfathering_timing.png?v=20261107" width="2200"/>
+<figcaption>The cumulative sales gap is smaller over the full year. This does not establish compensating later sales or identify permanently lost transactions.</figcaption>
+</figure>
+<figure class="figure-card figure-card-wide">
+<img alt="Pooled one- and two-year historical comparisons of monthly sales in 111 formerly key-school and 102 ordinary-school communities, relative to January–March 2018. Key–ordinary contrasts turn negative in December 2018 and early 2019. Coefficients are in asinh units, not percentages; bars are pointwise 95% school-cluster intervals. The pooled January–March 2019 average survives adjustment across nine phase averages; no individual month survives adjustment across the monthly family. Hatching marks historical observations after announcement, limiting interpretation of the later path." height="913" loading="lazy" src="plot/grandfathering_dynamic.png?v=20261112" width="2200"/>
+<figcaption>Relative sales weaken in early 2019 against a pre-announcement reference. The pooled first-quarter average survives adjustment for multiple testing; individual months do not. Intervals are pointwise.</figcaption>
+</figure>
+</div>
+</details>
+    </article>
+<article class="paper-card entry" data-tags="household-adjustment chinese-economy work-in-progress" aria-labelledby="paper-industrial-title" data-commit="8792162" data-reason="Updated research summary">
+      <div class="summary-grid">
+        <div class="summary-copy">
+          <div class="entry-meta"><span class="index-num">08</span><span class="entry-type">Work in progress</span><time datetime="2026-09-13" title="Last website update">Updated 13 Sep 2026</time></div>
+          <h3 class="paper-title" id="paper-industrial-title">Industrial Composition and Marriage Timing in China’s Third Front</h3>
+    <div class="authors">with Yi Yao (USI)</div><div class="finding">Heavy-industry exposure is associated with greater young singlehood inside Third Front provinces, but cohort comparisons do not establish a causal effect of the construction campaign.</div><div class="resources"><button type="button" data-expand="abstract-08" aria-expanded="false" aria-controls="abstract-08">Abstract</button><button type="button" data-expand="meta-08" aria-expanded="false" aria-controls="meta-08">Presentations</button></div></div><button class="paper-thumb" type="button" aria-haspopup="dialog" aria-label="Open figures for Industrial Composition and Marriage Timing in China’s Third Front">
+        <img src="plot/industrial_singlehood.png" alt="" loading="lazy">
+        <span>1 figure <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10V5h5m4 0h5v5m0 4v5h-5m-4 0H5v-5"/></svg></span></button></div><div class="abstract-text" hidden="" id="abstract-08">
+<p><strong>Abstract:</strong> Industrial employment can facilitate marriage through stable earnings while delaying household formation when jobs, housing, and residence are allocated together. We study this tension in China's Third Front using the 1982, 1990, and 2000 population censuses. In 1982, a 13.7-percentage-point increase in the registered heavy-industry share is associated with a 4.23-point larger gap in never-married rates between ages 20–24 and 30–34 inside designated provinces than elsewhere. Predetermined siting controls reduce the differential to 2.24 points. Retrospective first-marriage histories observed in 2000 yield a similar age profile, and education shares account for 15.5 percent of a comparable young–old gap. However, comparisons of pre-campaign and build-out cohorts do not yield a robust additional marriage shift inside Third Front provinces. The evidence documents a recurring association between industrial composition and young singlehood, rather than a causal effect of the construction campaign. It distinguishes a demographic pattern among residents of industrial places from an effect assigned to people exposed to a particular industrial policy.</p>
+<p class="jel">JEL J12 · J23 · N35 · O25 · P23</p></div><div id="meta-08" class="more-info" hidden><p><span class="meta-text">GLO-Guangzhou-2026 (IESR, 2026), USI IdEP Brown Bag (USI, 2026)</span></p></div><details class="paper-figs">
+<summary><span class="label">Show Figure</span></summary>
+<div class="paper-figs-grid">
+<figure class="figure-card">
+<img alt="The 1982 resident-stock marriage-age gradient is compared with pseudo-1982 gradients reconstructed from retrospective first-marriage histories in the 2000 census" height="1152" loading="lazy" src="plot/industrial_singlehood.png" width="2304"/>
+<figcaption>The 1982 census stock and retrospective first-marriage histories deliver similar point estimates, but they describe differently selected populations.</figcaption>
+</figure>
+</div>
+</details>
+    </article>
     <p class="filter-empty" id="filter-empty" hidden>No papers match these filters.</p>
   </div>
 
 </div>
-          
+
           <div id="code" class="content-region hide">
             <div class="page-header">
               <h2 class="page-title">Coding &amp; Resources</h2>
@@ -768,7 +606,7 @@
         </div>
         <div class="colophon-col colophon-col-right">
           <div class="colophon-label">Composed in</div>
-          IBM Plex Mono<br>
+          Source Serif 4 &amp; IBM Plex<br>
           Lugano &middot; 46.00&deg;N, 8.95&deg;E
         </div>
       </div>
@@ -789,10 +627,10 @@
           <button type="button" class="term-close" aria-label="Close terminal">&times;</button>
         </span>
       </div>
-      <div class="term-output" id="term-output"></div>
+      <div class="term-output" id="term-output" role="log"></div>
       <div class="term-prompt-row">
         <span class="term-prompt-text">tly@usi:~ $</span>
-        <input type="text" class="term-input" id="term-input" autocomplete="off" spellcheck="false" autocapitalize="off">
+        <input type="text" class="term-input" id="term-input" aria-label="Terminal command" autocomplete="off" spellcheck="false" autocapitalize="off">
       </div>
     </div>
 
@@ -827,7 +665,7 @@
     </dialog>
 
     <!-- Load additional JS scripts here -->
-    <script type="text/javascript" src="script.js?v=20261031-map"></script>
+    <script type="text/javascript" src="script.js?v=20261221a"></script>
 
   </body>
 </html>

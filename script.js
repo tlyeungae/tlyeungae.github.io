@@ -23,17 +23,6 @@
       $a.append('<span class="nav-cursor">▮</span>');
     }
   }
-  function flashTransition(region){
-    var $f = $('#page-flash'); if (!$f.length) return;
-    var name = region.replace('#','');
-    $f.html('&gt; loading <span style="color:#33ff66">' + name + '.module</span>... ');
-    $f.addClass('show');
-    setTimeout(function(){
-      $f.append('<span class="ok">\u2713</span>');
-    }, 180);
-    setTimeout(function(){ $f.removeClass('show'); }, 460);
-  }
-
   $(window).on('load hashchange', function(ev){
     $('.content-region').hide().css('animation', 'none');
     $('.main-menu a').removeClass('active');
@@ -49,7 +38,7 @@
     $region.css('animation', '');
     $('.main-menu a[href="'+ region +'"]').addClass('active');
     setActiveCursor();
-    if (ev && ev.type === 'hashchange') flashTransition(region);
+
 
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
@@ -61,7 +50,7 @@
     var $btn = $('#theme-toggle');
     function updateLabel() {
       var isLight = document.documentElement.getAttribute('data-theme') === 'light';
-      $btn.html(isLight ? '&lt; NIGHT' : '&lt; DAY');
+      $btn.attr('aria-label', isLight ? 'Switch to night mode' : 'Switch to day mode');
     }
     updateLabel();
     $btn.on('click', function() {
@@ -209,10 +198,8 @@
     var history = [];
     var hPos = -1;
 
-    // Floating tab to invite people
-    $('body').append('<button class="term-tab" type="button"><span class="key">`</span>open terminal</button>');
-    var $tab = $('.term-tab');
-    $tab.on('click', show);
+    var $tab = $('.console-switch');
+    $tab.on('click', function(){ if($term.hasClass('open')) hide(); else show(); });
 
     function escapeHtml(s){
       return String(s).replace(/[&<>"']/g, function(c){
@@ -228,18 +215,45 @@
     }
     function show(){
       $term.addClass('open').attr('aria-hidden','false');
-      $tab.addClass('hidden');
+      $tab.attr('aria-expanded', 'true');
       setTimeout(function(){ $input[0].focus(); }, 50);
     }
     function hide(){
       $term.removeClass('open').attr('aria-hidden','true');
-      $tab.removeClass('hidden');
+      $tab.attr('aria-expanded', 'false');
       $input.blur();
     }
 
     var COMMANDS = {
+      open: function(arg) {
+        var papers = document.querySelectorAll('#paper-list .entry');
+        var id = arg === 'jmp' ? 1 : Number(arg);
+        var link = papers[id-1] && papers[id-1].querySelector('.download');
+        if (!link) return out('No public PDF. Try open jmp or open 02.', 'err');
+        window.open(link.href, '_blank', 'noopener');
+        out('Opening ' + escapeHtml(papers[id-1].querySelector('.paper-title').textContent.trim()));
+      },
+      cite: function(arg) {
+        var n = arg === 'jmp' ? '01' : arg.padStart(2, '0');
+        var box = document.getElementById('cite-' + n);
+        if (!box) return out('Use cite 01, cite 02 or cite 03 for the working papers.', 'err');
+        out(escapeHtml(box.querySelector('p').textContent));
+      },
+      git: function(arg) {
+        if (arg !== 'log research') return out('Try git log research', 'dim');
+        out('Last website update by project', 'dim');
+        Array.from(document.querySelectorAll('#paper-list .entry')).sort(function(a,b) {
+          return b.querySelector('time').dateTime.localeCompare(a.querySelector('time').dateTime);
+        }).forEach(function(paper) {
+          var code=paper.dataset.commit;
+          out('<a target="_blank" rel="noopener" href="https://github.com/tlyeungae/tlyeungae.github.io/commit/'+code+'">'+code+'</a>  ' +
+            paper.querySelector('time').dateTime + '  [' + paper.querySelector('.index-num').textContent + ']  ' + escapeHtml(paper.dataset.reason));
+        });
+      },
       help: function(){
-        out('available commands:');
+        out('  <span class="kw">open jmp</span>       open the job market paper');
+        out('  <span class="kw">cite 01</span>        format a working paper citation');
+        out('  <span class="kw">git log research</span>   recent website updates by paper');
         out('  <span class="kw">help</span>          show this list');
         out('  <span class="kw">ls</span> [target]    list research / teaching / discussion');
         out('  <span class="kw">cat</span> [file]     cv | bio | email | committee');
@@ -254,7 +268,7 @@
       },
       ls: function(arg){
         if (!arg || arg === 'research' || arg === 'papers'){
-          out('<span class="kw">working_papers/</span>');
+          out('<span class="kw">research/</span>');
           $('#research .paper-card .paper-title').each(function(i){
             var num = (i+1).toString().padStart(2,'0');
             out('  ['+num+']  ' + escapeHtml($(this).text().trim()));
@@ -279,9 +293,9 @@
         if (!arg) { out('cat: usage: cat [cv|bio|email|committee]', 'err'); return; }
         if (arg === 'cv' || arg === 'cv.pdf'){
           out('opening <span class="kw">CV.pdf</span>...');
-          window.open('CV.pdf', '_blank');
+          window.open(document.querySelector('.cv-action').href, '_blank', 'noopener');
         } else if (arg === 'bio' || arg === 'about'){
-          var bio = ($('#home .home-bio p').first().text() || '').trim();
+          var bio = ($('#home .intro-copy').first().text() || '').trim();
           out(escapeHtml(bio.slice(0,360)) + (bio.length > 360 ? ' \u2026' : ''));
         } else if (arg === 'email'){
           out('<a href="mailto:tai.lo.yeung@usi.ch" style="color:var(--amber)">tai.lo.yeung@usi.ch</a>');
@@ -297,7 +311,7 @@
       whoami: function(){
         out('tly@usi.ch');
         out('  Tai Lo Yeung \u00b7 \u694a\u00a0\u5927\u9b6f');
-        out('  PhD Candidate, Department of Economics');
+        out('  Scientific Collaborator, Department of Economics');
         out('  Universit\u00e0 della Svizzera italiana');
       },
       ssh: function(arg){
@@ -333,7 +347,7 @@
         var $btn = $('#theme-toggle');
         if ($btn.length) {
           var isLight = arg === 'light';
-          $btn.html(isLight ? '&lt; NIGHT' : '&lt; DAY');
+          $btn.attr('aria-label', isLight ? 'Switch to night mode' : 'Switch to day mode');
         }
         out('theme set to <span class="kw">' + arg + '</span>');
       },
@@ -358,11 +372,12 @@
       var parts = cmd.split(/\s+/);
       var c = parts[0].toLowerCase();
       var arg = parts.slice(1).join(' ').toLowerCase();
-      if (COMMANDS[c]) COMMANDS[c](arg);
+      if (Object.prototype.hasOwnProperty.call(COMMANDS, c)) COMMANDS[c](arg);
       else out('command not found: ' + escapeHtml(c) + '. type \'help\'.', 'err');
     }
 
     function greet(){
+      out('Try <span class="kw">open jmp</span>, <span class="kw">cite 01</span> or <span class="kw">git log research</span>.');
       out('<span class="dim">// tly-001 terminal \u00b7 type \'help\' or hit esc to close</span>');
     }
     greet();
@@ -411,31 +426,25 @@
     $close.on('click', hide);
   });
 
-  // 5) Abstract toggles + figure-label sync
-  $(function() {
-    $('#research').on('click', '.toggle-abstract', function(e) {
-      if (this.tagName.toLowerCase() === 'a') e.preventDefault();
-      var $btn = $(this);
-      var $card = $btn.closest('.paper-card');
-      var $abstract = $card.find('.abstract-text').first();
-      if (!$abstract.length) return;
-      $abstract.stop(true, true).slideToggle(180, function() {
-        var isVisible = $abstract.is(':visible');
-        $btn.text(isVisible ? 'Hide abstract' : 'Show abstract');
-        $btn.attr('aria-expanded', String(isVisible));
-      });
+  // Keep each disclosure keyboard accessible and preserve the built-in gallery.
+  document.querySelectorAll('[data-expand]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var section = document.getElementById(btn.dataset.expand);
+      section.hidden = !section.hidden;
+      btn.setAttribute('aria-expanded', String(!section.hidden));
     });
-
-    function syncFigureLabels() {
-      $('#research details.paper-figs').each(function() {
-        var isOpen = this.open;
-        var $label = $(this).find('summary .label').first();
-        if ($label.length) $label.text(isOpen ? 'Hide figures' : 'Show figures');
-      });
-    }
-    syncFigureLabels();
-    document.querySelectorAll('#research details.paper-figs').forEach(function(el) {
-      el.addEventListener('toggle', syncFigureLabels);
+  });
+  document.querySelectorAll('.copy-citation').forEach(function(btn){
+    btn.addEventListener('click', async function(){
+      var text = btn.previousElementSibling;
+      try {
+        await navigator.clipboard.writeText(text.textContent);
+        btn.textContent = 'Copied';
+      } catch (e) {
+        window.getSelection().selectAllChildren(text);
+        btn.textContent = 'Selected for copying';
+      }
+      setTimeout(function(){ btn.textContent='Copy citation'; }, 2200);
     });
   });
 })(jQuery);
@@ -497,6 +506,10 @@
   document.querySelectorAll('#research .paper-card').forEach(function(card) {
     var gallery = Array.from(card.querySelectorAll('.figure-card'));
     var paperTitle = card.querySelector('.paper-title').textContent.trim();
+    var cover = card.querySelector('.paper-thumb');
+    if (cover) cover.addEventListener('click', function(){
+      gallery[0].querySelector('.figure-open').click();
+    });
     gallery.forEach(function(figure, number) {
       var thumbnail = figure.querySelector('img');
       var button = document.createElement('button');
@@ -513,7 +526,7 @@
       label.setAttribute('aria-hidden', 'true');
       button.appendChild(label);
       button.addEventListener('click', function() {
-        opener = button;
+        opener = cover || button;
         figures = gallery;
         title.textContent = paperTitle;
         showFigure(number);
@@ -591,6 +604,14 @@
     var emptyEl = document.getElementById('filter-empty');
     var clearBtn = document.getElementById('filter-clear');
     var total = cards.length;
+    var all = bar.querySelector('.all-papers');
+    var more = document.getElementById('more-filters');
+    var topics = document.getElementById('subjects');
+    more.addEventListener('click', function() {
+      topics.hidden = !topics.hidden;
+      more.setAttribute('aria-expanded', String(!topics.hidden));
+    });
+    all.addEventListener('click', function(){ clearBtn.click(); });
     function apply(){
       var byGroup = {};
       chips.forEach(function(c){
@@ -611,7 +632,10 @@
       });
       if (countEl) countEl.textContent = groups.length ? (shown + ' / ' + total + ' shown') : (total + ' papers');
       if (emptyEl) emptyEl.hidden = (shown !== 0);
-      if (clearBtn) clearBtn.hidden = (groups.length === 0);
+      all.setAttribute('aria-pressed', String(!groups.length));
+      var extras = groups.filter(function(g){ return g !== 'status'; }).length;
+      more.classList.toggle('has-filters', !!extras);
+      if (clearBtn) clearBtn.hidden = !extras;
       syncURL();
     }
     function syncURL(){
@@ -635,6 +659,12 @@
     }
     chips.forEach(function(c){
       c.addEventListener('click', function(){
+        if(c.dataset.group === 'status') {
+          chips.filter(function(other){return other !== c && other.dataset.group === 'status';}).forEach(function(other){
+            other.classList.remove('active');
+            other.setAttribute('aria-pressed','false');
+          });
+        }
         var on = c.classList.toggle('active');
         c.setAttribute('aria-pressed', on ? 'true' : 'false');
         apply();
@@ -649,4 +679,22 @@
   }
   if (document.readyState !== 'loading') init();
   else document.addEventListener('DOMContentLoaded', init);
+})();
+
+(function mobileMenu(){
+  const toggle = document.querySelector('.mobile-menu');
+  const nav = document.querySelector('.navbar');
+  function setOpen(open) {
+    toggle.setAttribute('aria-expanded',String(open));
+    nav.classList.toggle('open',open);
+  }
+  toggle.addEventListener('click',()=>setOpen(!nav.classList.contains('open')));
+  nav.addEventListener('click',e=>{if(e.target.closest('a')) setOpen(false);});
+  window.addEventListener('hashchange',()=>setOpen(false));
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape' && nav.classList.contains('open')){
+      setOpen(false);
+      toggle.focus();
+    }
+  });
 })();
