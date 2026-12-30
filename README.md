@@ -13,7 +13,7 @@ hosted by GitHub Pages at
 
 Household finance, with an emphasis on how lived experience becomes
 memory and shapes current financial decisions. The research studies
-portfolio entry and trading, saving, retirement leakage, and housing,
+portfolio entry and trading, saving, and housing,
 alongside the measurement of beliefs and preferences.
 
 A full list of working papers, abstracts, figures, and conference history
