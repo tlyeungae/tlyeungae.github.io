@@ -303,3 +303,10 @@ html:not([data-theme=light]) .paper-thumb img{filter:invert(.89) hue-rotate(180d
   #mini-term .term-hint{display:none}
   #mini-term{font-size:12px}
 }
+
+/* Earlier presentations are separate from the active research index. */
+#research .past-presentations{margin:26px 0 36px;color:var(--fg-dim);max-width:84ch}
+#research .past-presentations summary{cursor:pointer;font:500 13px/1.6 var(--mono);color:var(--amber);width:fit-content}
+#research .past-presentations h3{margin:18px 0 8px;color:var(--fg);font:500 23px/1.25 var(--serif)}
+#research .past-presentations p{margin:0;font:400 16px/1.6 var(--sans)}
+#research-filter:has(.filter-chip.active) ~ .past-presentations{display:none}

@@ -145,7 +145,7 @@
     console.log(
       '%c\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\n' +
       '\u2588   %cTLY-001 \u00b7 BOOT OK%c          \u2588\n' +
-      '\u2588   8 papers indexed         \u2588\n' +
+      '\u2588   ' + String(document.querySelectorAll('#paper-list .entry').length).padStart(2,' ') + ' papers indexed        \u2588\n' +
       '\u2588   14 conferences           \u2588\n' +
       '\u2588   5 languages              \u2588\n' +
       '\u2588   \u221e espressos              \u2588\n' +
@@ -236,7 +236,7 @@
       cite: function(arg) {
         var n = arg === 'jmp' ? '01' : arg.padStart(2, '0');
         var box = document.getElementById('cite-' + n);
-        if (!box) return out('Use cite 01, cite 02 or cite 03 for the working papers.', 'err');
+        if (!box) return out('Use cite 01 through cite 04 for the working papers.', 'err');
         out(escapeHtml(box.querySelector('p').textContent));
       },
       git: function(arg) {
@@ -245,9 +245,12 @@
         Array.from(document.querySelectorAll('#paper-list .entry')).sort(function(a,b) {
           return b.querySelector('time').dateTime.localeCompare(a.querySelector('time').dateTime);
         }).forEach(function(paper) {
-          var code=paper.dataset.commit;
-          out('<a target="_blank" rel="noopener" href="https://github.com/tlyeungae/tlyeungae.github.io/commit/'+code+'">'+code+'</a>  ' +
-            paper.querySelector('time').dateTime + '  [' + paper.querySelector('.index-num').textContent + ']  ' + escapeHtml(paper.dataset.reason));
+          var code = paper.dataset.commit;
+          var date = paper.querySelector('time').dateTime;
+          var label = date + '  [' + paper.querySelector('.index-num').textContent + ']';
+          var historyLink = code ? 'commit/' + code : 'commits/main/index.html?until=' + date + 'T23:59:59Z';
+          out('<a target="_blank" rel="noopener" href="https://github.com/tlyeungae/tlyeungae.github.io/' +
+            historyLink + '">' + label + '</a>  ' + escapeHtml(paper.dataset.reason));
         });
       },
       help: function(){
