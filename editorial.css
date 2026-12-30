@@ -137,8 +137,8 @@ body #colophon{padding:14px 0 30px}
 .entry-meta time{color:var(--fg-dim);text-transform:none;font-weight:400;letter-spacing:0;padding-left:14px;border-left:1px solid var(--rule-strong)}
 .index-num:before{content:"["}.index-num:after{content:"]"}
 #research .paper-title{font:500 clamp(26px,2.45vw,34px)/1.16 var(--serif)!important;letter-spacing:-.028em;text-shadow:none;text-wrap:pretty;margin:12px 0!important}
-.authors,.finding,#research .more-info,#research .entry .abstract-text{font:400 16.5px/1.55 var(--sans);color:var(--body);text-align:left;margin:10px 0 0}
-.authors{color:var(--fg-dim);font-size:15px}
+.authors,.former-title,.finding,#research .more-info,#research .entry .abstract-text{font:400 16.5px/1.55 var(--sans);color:var(--body);text-align:left;margin:10px 0 0}
+.authors,.former-title{color:var(--fg-dim);font-size:15px}
 #research .authors a{color:var(--fg-dim);text-decoration:underline;text-decoration-color:var(--rule-strong);text-underline-offset:3px}
 #research .entry .resources{margin-top:18px;gap:10px clamp(15px,1.55vw,23px);font:500 12.5px/1.4 var(--mono)}
 #research .resources a{color:var(--amber);gap:6px}
@@ -303,10 +303,3 @@ html:not([data-theme=light]) .paper-thumb img{filter:invert(.89) hue-rotate(180d
   #mini-term .term-hint{display:none}
   #mini-term{font-size:12px}
 }
-
-/* Earlier presentations are separate from the active research index. */
-#research .past-presentations{margin:26px 0 36px;color:var(--fg-dim);max-width:84ch}
-#research .past-presentations summary{cursor:pointer;font:500 13px/1.6 var(--mono);color:var(--amber);width:fit-content}
-#research .past-presentations h3{margin:18px 0 8px;color:var(--fg);font:500 23px/1.25 var(--serif)}
-#research .past-presentations p{margin:0;font:400 16px/1.6 var(--sans)}
-#research-filter:has(.filter-chip.active) ~ .past-presentations{display:none}
