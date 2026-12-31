@@ -139,6 +139,9 @@ body #colophon{padding:14px 0 30px}
 #research .paper-title{font:500 clamp(26px,2.45vw,34px)/1.16 var(--serif)!important;letter-spacing:-.028em;text-shadow:none;text-wrap:pretty;margin:12px 0!important}
 .authors,.former-title,.finding,#research .more-info,#research .entry .abstract-text{font:400 16.5px/1.55 var(--sans);color:var(--body);text-align:left;margin:10px 0 0}
 .authors,.former-title{color:var(--fg-dim);font-size:15px}
+#research .paper-award{display:flex;align-items:flex-start;gap:7px;margin:0;color:var(--amber);font:500 15px/1.45 var(--sans);text-align:left}
+#research .paper-award svg{flex:none;margin-top:2px}
+#research .award-name{display:inline-block}
 #research .authors a{color:var(--fg-dim);text-decoration:underline;text-decoration-color:var(--rule-strong);text-underline-offset:3px}
 #research .entry .resources{margin-top:18px;gap:10px clamp(15px,1.55vw,23px);font:500 12.5px/1.4 var(--mono)}
 #research .resources a{color:var(--amber);gap:6px}
